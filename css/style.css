@@ -1,0 +1,673 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root {
+  --primaryFont: "Roboto Condensed", sans-serif;
+  --primaryTextColor: #161722;
+  --primaryBgColor: #fff5eb;
+  --hoverColor: #ffd2a4;
+  --whiteColor: #ffffff;
+  --scendaryBgColor: #f5f2f0;
+}
+
+/* common css start */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+a {
+  text-decoration: none;
+}
+
+li {
+  list-style: none;
+}
+
+body {
+  font-family: var(--primaryFont);
+}
+
+.title h1 {
+  font-size: 48px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--primaryTextColor);
+  text-align: center;
+  margin-top: 16px;
+  line-height: 64px;
+}
+.title h4 {
+  font-size: 16px;
+  font-weight: 400;
+  text-transform: uppercase;
+  color: var(--primaryTextColor);
+  text-align: center;
+}
+
+.btn {
+  padding: 24px 64px;
+  background-color: var(--hoverColor);
+  color: var(--primaryTextColor);
+  font-size: 16px;
+  font-weight: 400;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+/* common css end */
+
+/* header section start */
+
+header {
+  width: 100%;
+
+  background-color: var(--primaryTextColor);
+}
+
+header .nav_wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+}
+
+header .nav_wrapper .nav_logo {
+  display: flex;
+  align-items: center;
+  gap: 128px;
+}
+header .nav_wrapper .nav_logo .nav_menu ul {
+  display: flex;
+  align-items: center;
+
+  gap: 48px;
+}
+
+header .nav_wrapper .nav_logo .nav_menu ul li a {
+  color: var(--whiteColor);
+  font-size: 16px;
+  font-weight: 400;
+  text-transform: uppercase;
+  transition: 0.4s;
+}
+header .nav_wrapper .nav_logo .nav_menu ul li a:hover {
+  color: var(--hoverColor);
+}
+
+header .nav_wrapper .nav_btn button {
+  padding: 20px 48px;
+  background-color: var(--hoverColor);
+  color: var(--primaryTextColor);
+  font-size: 16px;
+  font-weight: 400;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+/* header section end */
+/* hero section start */
+
+#hero {
+  background-image: url(../image/Image.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+#hero .hero_content {
+  padding: 128px 0;
+}
+#hero .hero_content h4 {
+  font-size: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--whiteColor);
+  margin-bottom: 16px;
+}
+#hero .hero_content h1 {
+  font-size: 64px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--whiteColor);
+  line-height: 82px;
+  margin-bottom: 32px;
+  max-width: 592px;
+}
+
+#hero .hero_content p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: var(--whiteColor);
+  position: relative;
+  max-width: 308px;
+  margin-top: 64px;
+}
+#hero .hero_content p::before {
+  content: "";
+  width: 18px;
+  height: 2px;
+  display: block;
+  background-color: var(--hoverColor);
+  position: absolute;
+  left: -32px;
+  top: 12px;
+}
+
+/* hero section end */
+/* about section start */
+
+#about_us {
+  padding-top: 128px;
+}
+
+#about_us .about_content_wrapper .card_items {
+  max-width: 411px;
+  padding: 80px;
+  background-color: var(--primaryBgColor);
+  position: relative;
+}
+#about_us .about_content_wrapper .card_items::after {
+  content: "";
+  width: 0%;
+  height: 16px;
+  display: block;
+  background-color: var(--hoverColor);
+  bottom: 0;
+  left: 0;
+  position: absolute;
+  transition: 0.4s;
+}
+#about_us .about_content_wrapper .card_items:hover:after {
+  width: 100%;
+}
+
+#about_us .about_content_wrapper .card_items h2 {
+  text-transform: uppercase;
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--primaryTextColor);
+  margin-top: 24px;
+  line-height: 44px;
+  letter-spacing: -1%;
+}
+#about_us .about_content_wrapper .card_items p {
+  margin-top: 8px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: var(--primaryTextColor);
+}
+#about_us .about_content_wrapper .card_items .card_icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: var(--hoverColor);
+  align-content: center;
+  text-align: center;
+}
+
+#about_us .about_content_wrapper {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: 64px;
+}
+
+/* about section end */
+/* compassion section start */
+
+#compassion {
+  padding-top: 128px;
+  padding-bottom: 193px;
+}
+
+#compassion .compassion_content {
+  text-align: center;
+}
+#compassion .compassion_content p {
+  color: var(--primaryTextColor);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  margin: 0 auto;
+  margin-top: 32px;
+  margin-bottom: 56px;
+  max-width: 846px;
+}
+
+#compassion .compassion_image {
+  max-width: 1024px;
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  margin: 0 auto;
+  gap: 24px;
+}
+
+#compassion .compassion_image .center {
+  margin-top: 48px;
+}
+
+#compassion .buttom_wrapper {
+  text-align: center;
+  margin-top: 60px;
+}
+#compassion .buttom_wrapper h4 {
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--primaryTextColor);
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+#compassion .buttom_wrapper h2 {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 44px;
+  letter-spacing: -1%;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+#compassion .buttom_wrapper p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  margin: 0 auto;
+  margin-bottom: 15px;
+  max-width: 512px;
+}
+#compassion .buttom_wrapper a {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 16px;
+  color: var(--primaryTextColor);
+  text-transform: capitalize;
+}
+#compassion .buttom_wrapper a i {
+  font-size: 12px;
+  margin-left: 6px;
+  color: var(--primaryTextColor);
+}
+
+/* compassion section end */
+/* church section start */
+
+#church {
+  padding-top: 128px;
+  padding-bottom: 128px;
+  background-color: var(--scendaryBgColor);
+}
+#church .church_content_wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 64px;
+}
+
+#church .church_content_wrapper .church_content {
+  max-width: 302px;
+  position: relative;
+  overflow: hidden;
+}
+
+#church .church_content_wrapper .church_content img {
+  max-width: 100%;
+}
+#church .church_content_wrapper .church_content .church_text {
+  background: linear-gradient(
+    360deg,
+    rgba(6, 6, 6, 1) 2%,
+    rgba(0, 0, 0, 0) 100%
+  );
+  padding: 32px;
+  position: absolute;
+  left: 0;
+  bottom: 0px;
+  transform: translateY(100px);
+  transition: 0.5s;
+}
+
+#church .church_content_wrapper .church_content:hover .church_text {
+  transform: translateY(0px);
+}
+
+#church .church_content_wrapper .church_content .church_text h2 {
+  font-size: 24px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: -1%;
+  color: var(--whiteColor);
+}
+
+#church .church_content_wrapper .church_content .church_text p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  margin-top: 16px;
+  color: var(--whiteColor);
+}
+
+/* church section end */
+/* church section start */
+
+#SERMONS {
+  padding: 128px 0;
+}
+
+#SERMONS .sermons_wrapper {
+  display: grid;
+  grid-template-columns: 34% 66%;
+  grid-template-rows: auto auto;
+}
+#SERMONS .sermons_wrapper .sermons_content {
+  background-color: var(--primaryBgColor);
+  padding: 61px 90px;
+}
+
+#SERMONS .sermons_wrapper .sermons_content h5 {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 8%;
+  color: var(--hoverColor);
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+#SERMONS .sermons_wrapper .sermons_content h3 {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -1%;
+  text-transform: uppercase;
+  color: var(--primaryTextColor);
+  margin-bottom: 16px;
+}
+
+#SERMONS .sermons_wrapper .sermons_content p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: var(--primaryTextColor);
+  margin-bottom: 32px;
+}
+
+#SERMONS .sermons_wrapper .sermons_content .time {
+  position: relative;
+  margin-bottom: 16px;
+}
+#SERMONS .sermons_wrapper .sermons_content .time i {
+  position: absolute;
+  top: 5px;
+  left: 0;
+}
+#SERMONS .sermons_wrapper .sermons_content .time span {
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--primaryTextColor);
+  display: inline-block;
+
+  line-height: 24px;
+  margin-left: 36px;
+}
+
+#SERMONS .sermons_wrapper .sermons_content button {
+  background-color: var(--primaryTextColor);
+  color: var(--hoverColor);
+  margin-top: 16px;
+}
+
+#SERMONS .sermons_wrapper .sermons_img img {
+  max-width: 100%;
+  height: 100%;
+}
+
+/* church section end */
+/* CTA section start */
+#cta .cta_bg {
+  background-image: url(../image/Background.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 128px 0;
+}
+
+#cta .cta_inner {
+  width: 768px;
+  background-color: var(--whiteColor);
+  margin: 0 auto;
+  padding: 72px 48px;
+  position: relative;
+}
+
+#cta .cta_inner h1 {
+  font-size: 48px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--primaryTextColor);
+  line-height: 64px;
+  letter-spacing: -1%;
+  width: 378px;
+}
+
+#cta .cta_inner p {
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--primaryTextColor);
+  line-height: 24px;
+  padding: 16px 0;
+  max-width: 302px;
+}
+
+#cta .cta_inner img {
+  position: absolute;
+  top: 50%;
+  right: 48px;
+  transform: translateY(-50%);
+}
+
+#cta .cta_inner::after {
+  content: "";
+  width: 0%;
+  height: 16px;
+  display: block;
+  background-color: var(--hoverColor);
+  bottom: 0;
+  left: 0;
+  position: absolute;
+  transition: 0.5s;
+}
+
+#cta .cta_inner:hover::after {
+  width: 100%;
+}
+
+/* CTA section end */
+
+/* blog section start */
+
+#blog {
+  padding: 128px 0;
+}
+
+#blog .blog_content_wrapper {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: 64px;
+}
+
+#blog .blog_content_wrapper .blog_items {
+  max-width: 302px;
+  background-color: var(--primaryBgColor);
+  padding: 48px 32px;
+  position: relative;
+  transition: 0.5s;
+}
+#blog .blog_content_wrapper .blog_items h4 {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--hoverColor);
+  letter-spacing: 8%;
+}
+#blog .blog_content_wrapper .blog_items h2 {
+  font-size: 24px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--primaryTextColor);
+  margin: 16px 0;
+  max-width: 218px;
+}
+#blog .blog_content_wrapper .blog_items p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 28px;
+  color: var(--primaryTextColor);
+  margin-bottom: 48px;
+}
+#blog .blog_content_wrapper .blog_items h5 {
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--primaryTextColor);
+  margin-bottom: 4px;
+  text-transform: capitalize;
+}
+
+#blog .blog_content_wrapper .blog_items::after {
+  content: "";
+  width: 0%;
+  height: 16px;
+  display: block;
+  background-color: var(--hoverColor);
+  bottom: 0;
+  left: 0;
+  position: absolute;
+  transition: 0.5s;
+}
+#blog .blog_content_wrapper .blog_items:hover::after {
+  width: 100%;
+}
+
+/* blog section end */
+
+/* footer start */
+
+footer {
+  background-color: var(--primaryTextColor);
+  padding: 64px 0;
+}
+
+footer .footer_wrapper {
+  display: grid;
+  grid-template-columns: 60% 40%;
+}
+
+footer .footer_wrapper .footer_left {
+  display: flex;
+}
+
+footer .footer_wrapper .footer_left .footer_logo a img {
+  max-width: 100%;
+}
+footer .footer_wrapper .footer_left .footer_logo h5 {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--whiteColor);
+  margin-top: 16px;
+  margin-bottom: 32px;
+}
+footer .footer_wrapper .footer_left .footer_logo h6 {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--whiteColor);
+  margin-top: 16px;
+}
+footer .footer_wrapper .footer_left .footer_logo {
+  margin-right: 259px;
+}
+
+footer .footer_wrapper .footer_left .footer_links {
+  margin-right: 72px;
+}
+footer .footer_wrapper .footer_left .footer_links h5 {
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--whiteColor);
+  margin-bottom: 20px;
+}
+footer .footer_wrapper .footer_left .footer_links ul li a {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--whiteColor);
+  margin-bottom: 24px;
+  display: block;
+  transition: 0.4s;
+}
+footer .footer_wrapper .footer_left .footer_links ul li a:hover {
+  color: var(--hoverColor);
+}
+
+footer .footer_wrapper .footer_left .footer_social h5 {
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--whiteColor);
+  margin-bottom: 20px;
+}
+footer .footer_wrapper .footer_left .footer_social ul {
+  display: flex;
+  gap: 20px;
+}
+footer .footer_wrapper .footer_left .footer_social ul li a i {
+  font-size: 18px;
+  color: var(--whiteColor);
+  transition: 0.4s;
+}
+footer .footer_wrapper .footer_left .footer_social ul li a i:hover {
+  color: var(--hoverColor);
+}
+
+footer .footer_wrapper .footer_right h2 {
+  margin-bottom: 32px;
+  font-size: 32px;
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: 44px;
+  letter-spacing: -1%;
+  color: var(--whiteColor);
+  max-width: 377px;
+}
+footer .footer_wrapper .footer_right .footer_input input {
+  padding: 23px 20px;
+  background-color: transparent;
+  border-color: rgb(204, 198, 198);
+  border-radius: 12px;
+  width: 100%;
+  color: var(--whiteColor);
+  font-size: 16px;
+}
+footer .footer_wrapper .footer_right .footer_input input::placeholder {
+  color: var(--whiteColor);
+  font-size: 16px;
+  font-weight: 400;
+  font-family: var(--primaryFont);
+}
+footer .footer_wrapper .footer_right .footer_input {
+  position: relative;
+}
+footer .footer_wrapper .footer_right .footer_input button {
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+
+/* footer end */
